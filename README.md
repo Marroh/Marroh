@@ -1,6 +1,4 @@
-- 👋 Hi, I’m a PhD student at Chinese Academic of Science, Intitute of Automation(CASIA).
-- 👀 With a background in CV & RL.
-- 🌱 My current research interests are (MA)RL & RL-tuning for LLM.
+Ph.D. candidate at [CASIA](http://english.ia.cas.cn/) with research interests spanning multiple subfields of machine learning, including reinforcement learning, multi-agent learning, and reinforcement fine-tuning for large language models. Expected to graduate in summer 2026 and currently seeking job opportunities.
 
 <!---
 Marroh/Marroh is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
