@@ -1,6 +1,1 @@
-Ph.D. candidate at [CASIA](http://www.ia.cas.cn/) with research interests spanning multiple subfields of machine learning, including reinforcement learning, multi-agent learning, and reinforcement fine-tuning for large language models. Expected to graduate in summer 2026 and currently seeking job opportunities.
-
-<!---
-Marroh/Marroh is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Hao Ma is currently a researcher at Tencent Hunyuan, focusing on the post-training of frontier models. He received his Ph.D. from the University of Chinese Academy of Sciences in 2026, advised by Prof. Zhiqiang Pu, and a B.Eng. from Beihang University in 2021. Prior to joining Tencent, he conducted research internships in language model alignment at Tongyi Lab and algorithm research at SenseTime. His research lies at the intersection of reinforcement learning, large language models, and multi-agent learning, with a primary interest in how intelligent systems learn, cooperate, and improve through interaction.
